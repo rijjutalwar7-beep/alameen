@@ -1,0 +1,6 @@
+{
+  "name": "Umrah Center",
+  "description": "Travel With Purpose. A complete platform for Umrah packages and services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
